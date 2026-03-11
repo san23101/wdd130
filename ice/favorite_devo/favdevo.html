@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Favorite Devotionals</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-image">
+        <h1>My Favorite<br>Devotionals</h1>
+      </div>
+    </header>
+    <main>
+      <div class="content-box">
+        <!-- Add your devotional content here -->
+         <div class="content-box">
+
+  <h2>Favorite Devotionals</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Speaker</th>
+        <th>Title</th>
+        <th>Location</th>
+        <th>Year</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Dallin H. Oaks</td>
+        <td>Truth and the Plan</td>
+        <td>BYU-Idaho</td>
+        <td>2023</td>
+      </tr>
+
+      <tr>
+        <td>Jeffrey R. Holland</td>
+        <td>Cast Not Away Therefore Your Confidence</td>
+        <td>BYU</td>
+        <td>1999</td>
+      </tr>
+
+      <tr>
+        <td>David A. Bednar</td>
+        <td>Seek Learning by Faith</td>
+        <td>BYU-Idaho</td>
+        <td>2007</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Add a New Devotional</h2>
+
+  <form>
+    
+    <label for="speaker">Speaker</label>
+    <input type="text" id="speaker" name="speaker" placeholder="Enter speaker name">
+
+    <label for="title">Title</label>
+    <input type="text" id="title" name="title" placeholder="Enter devotional title">
+
+    <label for="location">Location</label>
+    <input type="text" id="location" name="location" placeholder="Enter location">
+
+    <label for="year">Year</label>
+    <input type="number" id="year" name="year" placeholder="Enter year">
+
+    <button type="submit">Add Devotional</button>
+
+  </form>
+
+</div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
