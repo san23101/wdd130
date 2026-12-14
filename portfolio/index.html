@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The WDD 130 portfolio of Louis Sanchez, featuring web development projects and in-class exercises.">
+    <title>Louis Sanchez | WDD 130 Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" aria-label="Louis Sanchez portfolio home">
+            <img src="portal-logo.svg" alt="LS portfolio logo">
+        </a>
+        <p>Louis Sanchez · Web Development Portfolio</p>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="../wwr/index.html">WWR</a></li>
+                <li><a href="ice.html">ICE</a></li>
+                <li><a href="#about">About Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" aria-labelledby="welcome-heading">
+            <p>WDD 130 · Web Fundamentals</p>
+            <h1 id="welcome-heading">Welcome to my portfolio</h1>
+            <p>Hi, I'm Louis Sanchez. This site is where I’m collecting the websites and in-class exercises I create while learning web development.</p>
+            <p><a href="#work">Explore my class work</a></p>
+            <img src="../wwr/images/hero.png" alt="A rafting crew navigating a river, from my WWR project">
+        </section>
+
+        <section id="work" aria-labelledby="work-heading">
+            <h2 id="work-heading">Featured work</h2>
+            <p>These projects show some of the pages and skills I’m practicing in WDD 130.</p>
+
+            <article aria-labelledby="wwr-heading">
+                <img src="../wwr/images/rapids.jpg" alt="A raft traveling through whitewater rapids">
+                <h3 id="wwr-heading">White Water Rafting</h3>
+                <p>A rafting website project with trip information, river imagery, and a site plan.</p>
+                <p><a href="../wwr/index.html">Visit my WWR website</a></p>
+            </article>
+
+            <article aria-labelledby="ice-heading">
+                <img src="../ice/gallery/images/christus.png" alt="Artwork featured in my image gallery exercise">
+                <h3 id="ice-heading">In-Class Exercises</h3>
+                <p>Small projects and exercises where I practice page structure, layout, images, forms, and CSS.</p>
+                <p><a href="ice.html">Browse my ICE exercises</a></p>
+            </article>
+        </section>
+
+        <section id="ice" aria-labelledby="ice-list-heading">
+            <h2 id="ice-list-heading">In-class exercises</h2>
+            <p>Here are some of the exercises I have worked on so far. I’ll continue adding to this list as I complete more class work.</p>
+            <table>
+                <caption>WDD 130 exercise projects</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Exercise</th>
+                        <th scope="col">Practice focus</th>
+                        <th scope="col">Project link</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Positioning</th>
+                        <td>Arrange page elements with CSS positioning and layout.</td>
+                        <td><a href="../ice/positioning/positioning.html">View positioning exercises</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Grid Flags</th>
+                        <td>Build flag layouts using CSS Grid.</td>
+                        <td><a href="../ice/grid_flags/flags.html">View grid flags</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Prophet Cards</th>
+                        <td>Present information in a card layout.</td>
+                        <td><a href="../ice/prophet_cards/oaks.html">View prophet card</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Valentines</th>
+                        <td>Practice styling a themed web page.</td>
+                        <td><a href="../ice/valentines/index.html">View Valentines page</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Sign Up</th>
+                        <td>Practice building a sign-up form.</td>
+                        <td><a href="../ice/signup/signup.html">View sign-up page</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Apostle Spotlight</th>
+                        <td>Organize profile information and images.</td>
+                        <td><a href="../ice/apostle_spotlight/apostles.html">View Apostle Spotlight</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Halloween</th>
+                        <td>Practice creating and styling a themed page.</td>
+                        <td><a href="../ice/halloween/index.html">View Halloween page</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Favorite Devotional</th>
+                        <td>Share a favorite devotional in a web page.</td>
+                        <td><a href="../ice/favorite_devo/favdevo.html">View devotional page</a></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Image Gallery</th>
+                        <td>Arrange images in a gallery layout.</td>
+                        <td><a href="../ice/gallery/gallery.html">View image gallery</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About me</h2>
+            <h3>A student learning by building</h3>
+            <p>I’m Louis Sanchez, a student in WDD 130. I’m building this portfolio to keep my class projects together and show what I learn as I practice creating websites.</p>
+            <h4>What I’m learning</h4>
+            <h5>Web development foundations</h5>
+            <ul>
+                <li>Write clear, semantic HTML.</li>
+                <li>Organize page content so it is easy to understand and navigate.</li>
+                <li>Use CSS to create responsive, welcoming designs.</li>
+            </ul>
+            <h6>My current focus</h6>
+            <p>For this step, I’m turning my portal design plan into a well-organized HTML page.</p>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+            <p>This sample form is for the page structure exercise and does not send messages yet.</p>
+            <form action="index.html" method="get">
+                <fieldset>
+                    <legend>Send me a message</legend>
+                    <p>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </p>
+                    <p>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </p>
+                    <p>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </p>
+                    <button type="submit">Submit</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Louis Sanchez · WDD 130</p>
+        <p><a href="#home">Back to top</a></p>
+    </footer>
+</body>
+</html>

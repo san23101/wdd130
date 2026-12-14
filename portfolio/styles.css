@@ -1,0 +1,19 @@
+:root {
+    --forest-green: #234735;
+    --wood-brown: #76543b;
+    --beige: #d7c2a3;
+    --cream: #f7f3e9;
+    --light-gray: #e6e8e4;
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--forest-green);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}

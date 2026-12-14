@@ -116,10 +116,572 @@
 
     <img src="https://byui-wdd.github.io/wdd130/rafting_images/wireframe_home.png" alt="home page wireframe" />
 
+    <h3>Detailed Desktop Wireframe</h3>
+    <div class="wireframe-demo" aria-label="Detailed rafting homepage wireframe">
+      <div class="wireframe-header">
+        <div class="wireframe-logo">Sanchez Water</div>
+        <nav class="wireframe-nav">
+          <span>Home</span>
+          <span>Trips</span>
+          <span>About</span>
+          <span>Safety</span>
+          <span>Contact</span>
+        </nav>
+        <button class="book-btn">Book Now</button>
+      </div>
+
+      <section class="wireframe-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Rexburg River Adventures</p>
+          <h4>Adventure begins on the water.</h4>
+          <p>Family trips, guided whitewater, and scenic river excursions built around safety and unforgettable views.</p>
+          <div class="hero-actions">
+            <button>View Trips</button>
+            <button class="secondary">Learn More</button>
+          </div>
+        </div>
+        <div class="hero-photo">Hero Photo</div>
+      </section>
+
+      <section class="wireframe-features">
+        <div class="feature-card">
+          <div class="feature-block"></div>
+          <h5>Family Rafting</h5>
+        </div>
+        <div class="feature-card">
+          <div class="feature-block"></div>
+          <h5>Scenic Tours</h5>
+        </div>
+        <div class="feature-card">
+          <div class="feature-block"></div>
+          <h5>Guided Expeditions</h5>
+        </div>
+      </section>
+
+      <section class="wireframe-about">
+        <div class="about-image">Image</div>
+        <div class="about-copy">
+          <p class="eyebrow dark">Why Choose Us?</p>
+          <h4>Expert guides. Safe gear. Big memories.</h4>
+          <p>We combine local knowledge, CPR-certified staff, and high-quality equipment so every trip feels exciting and secure.</p>
+        </div>
+      </section>
+
+      <section class="wireframe-trips">
+        <div class="trip-card">
+          <div class="trip-image"></div>
+          <h5>Half-Day Float</h5>
+        </div>
+        <div class="trip-card">
+          <div class="trip-image"></div>
+          <h5>Rapid Rush</h5>
+        </div>
+        <div class="trip-card">
+          <div class="trip-image"></div>
+          <h5>Sunset Tour</h5>
+        </div>
+      </section>
+
+      <footer class="wireframe-footer">
+        <div>Contact</div>
+        <div>Safety</div>
+        <div>Reviews</div>
+      </footer>
+    </div>
+
+    <h3>Mobile Wireframe</h3>
+    <div class="mobile-wireframe" aria-label="Mobile rafting homepage wireframe">
+      <header class="mobile-header">
+        <div class="mobile-logo">SW</div>
+        <div class="mobile-menu">☰</div>
+      </header>
+      <section class="mobile-hero">
+        <p class="eyebrow">River Adventure</p>
+        <h4>Make a splash.</h4>
+      </section>
+      <div class="mobile-button-row">
+        <button>Book</button>
+        <button class="secondary">More</button>
+      </div>
+      <div class="mobile-feature-grid">
+        <div class="mobile-feature">Trip</div>
+        <div class="mobile-feature">Safety</div>
+        <div class="mobile-feature">Gear</div>
+      </div>
+      <div class="mobile-card">
+        <div class="mobile-card-image"></div>
+        <p>Popular route</p>
+      </div>
+      <div class="mobile-card small">
+        <p>Testimonials</p>
+      </div>
+    </div>
+
+    <h3>HTML Wireframe Structure</h3>
+    <pre class="code-block"><code>&lt;header class="site-header"&gt;
+  &lt;div class="logo"&gt;Sanchez Water&lt;/div&gt;
+  &lt;nav&gt;
+    &lt;a href="#"&gt;Home&lt;/a&gt;
+    &lt;a href="#"&gt;Trips&lt;/a&gt;
+    &lt;a href="#"&gt;About&lt;/a&gt;
+    &lt;a href="#"&gt;Safety&lt;/a&gt;
+    &lt;a href="#"&gt;Contact&lt;/a&gt;
+  &lt;/nav&gt;
+  &lt;button&gt;Book Now&lt;/button&gt;
+&lt;/header&gt;
+
+&lt;section class="hero"&gt;
+  &lt;div class="hero-copy"&gt;
+    &lt;h1&gt;Adventure begins on the water.&lt;/h1&gt;
+    &lt;p&gt;Family trips, guided whitewater, and scenic tours.&lt;/p&gt;
+    &lt;div class="cta"&gt;
+      &lt;button&gt;View Trips&lt;/button&gt;
+      &lt;button&gt;Learn More&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="hero-image"&gt;&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class="features"&gt;
+  &lt;article&gt;Family Rafting&lt;/article&gt;
+  &lt;article&gt;Scenic Tours&lt;/article&gt;
+  &lt;article&gt;Guided Expeditions&lt;/article&gt;
+&lt;/section&gt;
+
+&lt;section class="about"&gt;
+  &lt;img src="river.jpg" alt="river"&gt;
+  &lt;div&gt;Why choose us?&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;footer&gt;Contact information and social links&lt;/footer&gt;</code></pre>
+
     <h3>[Page 2]</h3>
 
     <!-- <img src="#" alt="page 2 wireframe"> -->
   </main>
+
+  <style>
+    :root {
+      --primary-color: #2d718f;
+      --secondary-color: #343a40;
+      --accent1-color: #f0cf70;
+      --accent2-color: #ee3b3b;
+      --headline-color-on-white: #2d718f;
+      --headline-color-on-color: #ffffff;
+      --paragraph-color-on-white: #343a40;
+      --paragraph-color-on-color: #ffffff;
+      --paragraph-background-color: #2d718f;
+      --nav-link-color: #343a40;
+      --nav-background-color: #f0cf70;
+      --nav-hover-link-color: #ffffff;
+      --nav-hover-background-color: #2d718f;
+      --sand-color: #f3e8d2;
+      --white-color: #ffffff;
+      --charcoal-color: #343a40;
+    }
+
+    body {
+      background-color: var(--sand-color);
+      color: var(--charcoal-color);
+    }
+
+    header {
+      color: var(--white-color);
+      background-color: var(--primary-color);
+    }
+
+    header > h1,
+    header > h2 {
+      color: var(--white-color);
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      color: var(--primary-color);
+    }
+
+    p {
+      color: var(--charcoal-color);
+    }
+
+    main {
+      background-color: var(--white-color);
+      padding: 1rem;
+    }
+
+    p.colored {
+      background-color: var(--primary-color);
+      color: var(--white-color);
+    }
+
+    hr {
+      background: linear-gradient(90deg, #c91f2b, #ff7770 48%, #d92832);
+    }
+
+    nav {
+      background-color: var(--nav-background-color);
+    }
+
+    nav a:link,
+    nav a:visited {
+      color: var(--nav-link-color);
+    }
+
+    nav a:hover {
+      color: var(--nav-hover-link-color);
+      background-color: var(--charcoal-color);
+    }
+
+    .colors th {
+      background-color: var(--secondary-color);
+      color: var(--white-color);
+    }
+
+    .colors td {
+      position: relative;
+      color: var(--white-color);
+      font-weight: 700;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
+    }
+
+    .colors td::after {
+      display: block;
+      font-size: 0.75rem;
+    }
+
+    .colors .primary::after {
+      content: "River Blue";
+    }
+
+    .colors .secondary::after {
+      content: "Charcoal";
+    }
+
+    .colors .accent1::after {
+      content: "Light Gold";
+      color: var(--charcoal-color);
+      text-shadow: none;
+    }
+
+    .colors .accent2::after {
+      content: "Glossy Red";
+    }
+
+    .sm-home,
+    .sm-page2,
+    .sm-page3 {
+      background-color: var(--accent1-color);
+      color: var(--charcoal-color);
+    }
+
+    .top,
+    .left,
+    .right {
+      border-color: var(--primary-color);
+    }
+
+    .wireframe-demo,
+    .mobile-wireframe {
+      border: 2px solid var(--secondary-color);
+      background: var(--sand-color);
+      border-radius: 12px;
+      margin: 1.25rem 0 2rem;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(52, 58, 64, 0.16);
+    }
+
+    .wireframe-header,
+    .wireframe-hero,
+    .wireframe-features,
+    .wireframe-about,
+    .wireframe-trips,
+    .wireframe-footer,
+    .mobile-header,
+    .mobile-button-row,
+    .mobile-feature-grid {
+      display: flex;
+      align-items: center;
+    }
+
+    .wireframe-header {
+      justify-content: space-between;
+      background: var(--primary-color);
+      color: white;
+      padding: 1rem 1.5rem;
+      gap: 1rem;
+    }
+
+    .wireframe-logo,
+    .mobile-logo {
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+    }
+
+    .wireframe-nav {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      font-size: 0.8rem;
+    }
+
+    .wireframe-nav span {
+      background: rgba(255, 255, 255, 0.12);
+      padding: 0.45rem 0.7rem;
+      border-radius: 999px;
+    }
+
+    .book-btn,
+    .hero-actions button,
+    .mobile-button-row button {
+      background: var(--accent1-color);
+      color: var(--charcoal-color);
+      border: none;
+      border-radius: 999px;
+      padding: 0.7rem 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .hero-actions .secondary,
+    .mobile-button-row .secondary {
+      background: transparent;
+      border: 2px solid var(--primary-color);
+      color: var(--primary-color);
+    }
+
+    .wireframe-hero {
+      padding: 1.5rem;
+      gap: 1rem;
+      background: var(--sand-color);
+    }
+
+    .hero-copy {
+      flex: 1.5;
+      padding: 1rem;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin: 0 0 0.5rem;
+    }
+
+    .dark {
+      color: var(--accent2-color);
+    }
+
+    .hero-copy h4,
+    .about-copy h4,
+    .mobile-hero h4 {
+      margin: 0 0 0.75rem;
+      color: var(--primary-color);
+      font-size: 2rem;
+      line-height: 1.1;
+    }
+
+    .hero-photo,
+    .about-image,
+    .trip-image,
+    .feature-block,
+    .mobile-card-image {
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.35), transparent 38%, rgba(255, 255, 255, 0.12) 52%, transparent 72%),
+        linear-gradient(135deg, var(--primary-color), var(--accent2-color));
+      border-radius: 12px;
+      border: 2px solid var(--secondary-color);
+    }
+
+    .hero-photo {
+      flex: 1;
+      min-height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .wireframe-features,
+    .wireframe-trips {
+      gap: 1rem;
+      padding: 1.25rem;
+      background: var(--white-color);
+      justify-content: space-between;
+    }
+
+    .feature-card,
+    .trip-card {
+      flex: 1;
+      background: var(--sand-color);
+      border: 2px solid var(--primary-color);
+      border-radius: 12px;
+      padding: 0.75rem;
+      text-align: center;
+    }
+
+    .feature-block,
+    .trip-image {
+      min-height: 110px;
+      margin-bottom: 0.75rem;
+    }
+
+    .wireframe-about {
+      gap: 1rem;
+      padding: 1.25rem;
+      background: #f8f3e9;
+    }
+
+    .about-image {
+      flex: 1;
+      min-height: 180px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-weight: 700;
+    }
+
+    .about-copy {
+      flex: 1.4;
+      padding: 0.75rem;
+    }
+
+    .wireframe-footer {
+      justify-content: space-between;
+      background: var(--secondary-color);
+      color: white;
+      padding: 1rem 1.5rem;
+    }
+
+    .mobile-wireframe {
+      max-width: 360px;
+      margin: 1.25rem auto 2rem;
+      padding: 1rem;
+      background: var(--sand-color);
+    }
+
+    .mobile-header {
+      justify-content: space-between;
+      background: var(--primary-color);
+      color: white;
+      border-radius: 10px 10px 0 0;
+      padding: 0.75rem 1rem;
+    }
+
+    .mobile-menu {
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+
+    .mobile-hero {
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.35), transparent 38%, rgba(255, 255, 255, 0.12) 52%, transparent 72%),
+        linear-gradient(135deg, var(--primary-color), var(--accent2-color));
+      color: white;
+      padding: 1.2rem 1rem;
+      min-height: 110px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .mobile-hero .eyebrow,
+    .mobile-hero h4 {
+      color: white;
+    }
+
+    .mobile-button-row {
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.8rem 0;
+    }
+
+    .mobile-button-row button {
+      flex: 1;
+    }
+
+    .mobile-feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .mobile-feature {
+      background: var(--white-color);
+      border: 1px solid var(--primary-color);
+      border-radius: 10px;
+      min-height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+
+    .mobile-card {
+      background: var(--white-color);
+      border: 1px solid var(--primary-color);
+      border-radius: 10px;
+      padding: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .mobile-card-image {
+      min-height: 90px;
+      margin-bottom: 0.6rem;
+    }
+
+    .mobile-card.small {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .code-block {
+      background: var(--secondary-color);
+      color: var(--white-color);
+      padding: 1rem;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 0.82rem;
+      line-height: 1.6;
+      margin: 1rem 0 2rem;
+    }
+
+    @media (max-width: 700px) {
+      .wireframe-header,
+      .wireframe-hero,
+      .wireframe-about,
+      .wireframe-features,
+      .wireframe-trips,
+      .wireframe-footer {
+        flex-direction: column;
+      }
+
+      .wireframe-nav {
+        width: 100%;
+      }
+
+      .hero-copy h4,
+      .about-copy h4 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
 </body>
 
 </html>
