@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title description">
-    <title id="title">Louis Sanchez portfolio logo</title>
-    <desc id="description">White LS monogram on a forest green rounded square with a beige accent.</desc>
-    <rect width="120" height="120" rx="26" fill="#234735"/>
-    <path d="M22 84h31V72H36V36H22z" fill="#fff"/>
-    <path d="M64 82c5 3 12 4 18 4 13 0 22-7 22-18 0-10-6-15-18-18l-5-1c-6-2-8-3-8-6 0-4 4-6 9-6 6 0 11 2 15 5l6-10c-6-4-13-6-22-6-13 0-21 7-21 18 0 9 6 15 18 18l5 1c6 2 8 3 8 6s-3 5-9 5c-7 0-13-2-19-6z" fill="#fff"/>
-    <circle cx="97" cy="24" r="8" fill="#d7c2a3"/>
-</svg>
