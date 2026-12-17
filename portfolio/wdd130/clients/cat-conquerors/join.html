@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Join | Cat Conquerors
+  </title>
+  <!-- Change this path if the team's shared stylesheet has a different name. -->
+  <link href="styles/stylesheet.css" rel="stylesheet"/>
+  <style>
+   .join-page { margin: 0; background: #202C38; color: white; font-family: Verdana, sans-serif; }
+        .join-page .join-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 16px 5%; background: #202C38; border-bottom: 2px solid #F9F397; }
+        .join-header img { width: 100px; height: auto; display: block; }
+        .join-header nav { display: flex; flex-wrap: wrap; gap: 24px; }
+        .join-header nav a { color: white; text-decoration: none; font-weight: bold; }
+        .join-header nav a:hover, .join-header nav a[aria-current="page"] { color: #F9F397; text-decoration: underline; }
+        .join-main { max-width: 850px; margin: 0 auto; padding: 48px 20px 70px; }
+        .join-main h1 { font-family: Verdana, sans-serif; text-align: center; color: #F9F397; font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 40px; }
+        .join-form { box-sizing: border-box; max-width: 520px; margin: auto; padding: 32px; border: 3px solid #295A3A; border-radius: 10px; background: white; color: #202C38; }
+        .join-form label { display: block; font-weight: bold; margin-bottom: 8px; }
+        .join-form input { box-sizing: border-box; width: 100%; padding: 12px; margin-bottom: 24px; border: 1px solid #202C38; border-radius: 4px; font: inherit; }
+        .join-form button { display: block; margin: 0 auto; padding: 12px 32px; background: #295A3A; color: white; font: inherit; font-weight: bold; border: none; border-radius: 6px; cursor: pointer; }
+        .join-form button:hover { background: #202C38; color: #F9F397; }
+        .join-form :focus-visible { outline: 3px solid #295A3A; outline-offset: 3px; }
+        .join-header a:focus-visible { outline: 3px solid #F9F397; outline-offset: 3px; }
+        #join-status { text-align: center; margin-bottom: 0; }
+        #join-status:empty { display: none; }
+        @media (max-width: 480px) { .join-page .join-header { flex-direction: column; } .join-form { padding: 22px; } }
+  </style>
+ </head>
+ <body class="join-page">
+  <header class="join-header">
+   <a href="index.html">
+    <img alt="Cat Conquerors logo" src="images/logo.png"/>
+   </a>
+   <nav aria-label="Main navigation">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="sharks.html">
+     Sharks
+    </a>
+    <a aria-current="page" href="join.html">
+     Join
+    </a>
+   </nav>
+  </header>
+  <main class="join-main">
+   <h1>
+    Join the Cat Clan!
+   </h1>
+   <!-- Classroom demonstration: no personal information is sent or saved. -->
+   <form class="join-form" onsubmit="event.preventDefault(); document.getElementById('join-status').textContent = 'Thanks for joining! This is a demo; no information was sent.';">
+    <label for="name">
+     Name:
+    </label>
+    <input autocomplete="name" id="name" name="name" required="" type="text"/>
+    <label for="email">
+     Email:
+    </label>
+    <input autocomplete="email" id="email" name="email" required="" type="email"/>
+    <label for="job">
+     Preferred Job:
+    </label>
+    <input id="job" name="job" required="" type="text"/>
+    <button type="submit">
+     Submit
+    </button>
+    <p id="join-status" role="status">
+    </p>
+   </form>
+  </main>
+  <div style="background:#f7f3e9;padding:12px;text-align:center;font:16px Arial">
+   <a href="../index.html" style="color:#234735">
+    ← Back to Client Design Pages
+   </a>
+  </div>
+ </body>
+</html>

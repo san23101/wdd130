@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Cats VS Sharks | Cat Conquerors
+  </title>
+  <style>
+   :root {
+      --black: #111820;
+      --blue: #1d5c7c;
+      --brown: #583021;
+      --white: #ffffff;
+      --light-blue: #d9edf4;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--black);
+      background: var(--white);
+      font-family: Verdana, Geneva, sans-serif;
+      line-height: 1.7;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 4px solid var(--blue);
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .nav {
+      width: min(1120px, calc(100% - 36px));
+      min-height: 76px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      color: var(--white);
+      font-family: Tahoma, Arial, sans-serif;
+      font-size: clamp(1rem, 2.3vw, 1.35rem);
+      font-weight: bold;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: clamp(16px, 4vw, 42px);
+      font-size: .76rem;
+      font-weight: bold;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .nav-links a {
+      padding: 8px 0;
+      color: var(--white);
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible,
+    .nav-links a[aria-current="page"] {
+      color: var(--light-blue);
+      border-bottom-color: var(--light-blue);
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 36px));
+      margin: auto;
+    }
+
+    .hero {
+      min-height: 480px;
+      display: grid;
+      place-items: center;
+      position: relative;
+      overflow: hidden;
+      margin-left: calc((1120px - 100vw) / 2);
+      margin-right: calc((1120px - 100vw) / 2);
+      padding: 70px 20px;
+      color: var(--white);
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 110%, rgba(29, 92, 124, .95), transparent 48%),
+        linear-gradient(150deg, #08141d 10%, #163a4d 58%, #071016 100%);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: .2;
+      background: repeating-linear-gradient(
+        160deg,
+        transparent 0 32px,
+        #fff 33px 34px
+      );
+      transform: rotate(-8deg) scale(1.25);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-shark {
+      display: block;
+      margin-bottom: 14px;
+      filter: grayscale(1) brightness(1.4);
+      font-size: clamp(5rem, 18vw, 10rem);
+      line-height: 1;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: #a6d9e9;
+      font-size: .75rem;
+      font-weight: bold;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.05;
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 8vw, 6.2rem);
+      text-transform: uppercase;
+    }
+
+    .hero-subtitle {
+      max-width: 670px;
+      margin: 22px auto 0;
+      color: #e6f5fa;
+      font-size: 1.1rem;
+    }
+
+    .report {
+      padding: 72px 0 30px;
+    }
+
+    .report-heading {
+      max-width: 820px;
+      margin: 0 auto 40px;
+      text-align: center;
+    }
+
+    .report-heading h2 {
+      color: var(--blue);
+      font-size: clamp(2rem, 5vw, 3.8rem);
+      text-transform: uppercase;
+    }
+
+    .report-heading p {
+      margin-top: 18px;
+      color: #4d5961;
+    }
+
+    .story {
+      margin: 34px 0;
+      padding: clamp(24px, 5vw, 52px);
+      border-left: 10px solid var(--blue);
+      background: var(--light-blue);
+      box-shadow: 8px 8px 0 var(--brown);
+    }
+
+    .story:nth-of-type(odd) {
+      border-left-color: var(--brown);
+      background: #f2e9e5;
+    }
+
+    .story-label {
+      color: var(--brown);
+      font-size: .74rem;
+      font-weight: bold;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .story h3 {
+      margin-top: 10px;
+      font-size: clamp(1.5rem, 3vw, 2.5rem);
+    }
+
+    .story p {
+      margin: 18px 0 0;
+    }
+
+    .story strong {
+      color: var(--blue);
+    }
+
+    .sources {
+      margin-top: 80px;
+      padding: 34px 0;
+      border-top: 4px double var(--black);
+      color: #4d5961;
+      font-size: .84rem;
+    }
+
+    .sources h2 {
+      color: var(--black);
+      font-size: 1.2rem;
+      text-transform: uppercase;
+    }
+
+    .site-footer {
+      margin-top: 36px;
+      padding: 28px 20px;
+      background: var(--black);
+      color: var(--white);
+      text-align: center;
+      font-size: .75rem;
+      font-weight: bold;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 700px) {
+      .nav {
+        min-height: 100px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+      }
+
+      .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: .66rem;
+      }
+
+      .hero {
+        min-height: 420px;
+        margin-left: -18px;
+        margin-right: -18px;
+      }
+    }
+  </style>
+ </head>
+ <body>
+  <header class="site-header">
+   <nav aria-label="Main navigation" class="nav">
+    <a class="brand" href="index.html">
+     Cat Conquerors
+    </a>
+    <div class="nav-links">
+     <a href="index.html">
+      Home
+     </a>
+     <a aria-current="page" href="sharks.html">
+      Sharks
+     </a>
+     <a href="join.html">
+      Join
+     </a>
+    </div>
+   </nav>
+  </header>
+  <main class="page">
+   <section class="hero">
+    <div class="hero-content">
+     <span aria-hidden="true" class="hero-shark">
+      🦈
+     </span>
+     <p class="eyebrow">
+      Cat Conquerors threat report
+     </p>
+     <h1>
+      Cats VS Sharks
+     </h1>
+     <p class="hero-subtitle">
+      The Shark Clan is evolving. Learn about the enemy threatening
+          the galaxy before it is too late.
+     </p>
+    </div>
+   </section>
+   <section aria-labelledby="report-title" class="report">
+    <div class="report-heading">
+     <h2 id="report-title">
+      Shark Clan History and Threat Report
+     </h2>
+     <p>
+      Classification: Galactic Threat Level - Critical.
+      <br/>
+      Issued by: Cat Conquerors High Command.
+     </p>
+    </div>
+    <article class="story">
+     <span class="story-label">
+      Passage 3 / The Evolution Crisis
+     </span>
+     <h3>
+      The Shark Clan keeps getting stronger
+     </h3>
+     <p>
+      What the Cat Conquerors did not initially understand was that
+          the Shark Clan was evolving at an alarming rate. During the early
+          stages of the war, the Shark Clan began developing increasingly
+          powerful biological mutations. Each new mutation made them more
+          dangerous and more difficult to defeat.
+     </p>
+     <p>
+      Their first major adaptation was an increase in physical durability,
+          making them capable of withstanding attacks that would have previously
+          eliminated them. Then came something even more concerning:
+      <strong>
+       legs.
+      </strong>
+     </p>
+     <p>
+      Previously limited by their aquatic biology, the Shark Clan developed
+          functional legs, allowing them to move freely across land-based
+          environments. Suddenly, planets that had once been difficult for
+          them to invade became easy targets.
+     </p>
+     <p>
+      But the mutations did not stop there. After only a few more major
+          engagements, the Shark Clan developed arms. This allowed them to
+          operate machinery, handle weapons, and, most importantly, physically
+          attack and destroy CC battleships.
+     </p>
+     <p>
+      And then came their most devastating mutation yet:
+      <strong>
+       laser eyes.
+      </strong>
+      With the ability to fire powerful energy
+          beams directly from their eyes, the Shark Clan became an even greater
+          threat to CC forces.
+     </p>
+     <p>
+      What had once been considered an easy military victory had transformed
+          into a desperate fight for survival.
+     </p>
+    </article>
+    <article class="story">
+     <span class="story-label">
+      Passage 4 / The Current Situation
+     </span>
+     <h3>
+      The galaxy needs defenders
+     </h3>
+     <p>
+      Today, the Cat Conquerors are facing the most dangerous conflict
+          in their entire history. The Shark Clan continues to evolve, with
+          each new mutation potentially making previous CC military strategies
+          completely ineffective.
+     </p>
+     <p>
+      Their growing numbers, combined with their rapidly advancing biological
+          abilities, have pushed the Cat Conquerors to the brink. Even the most
+          experienced CC commanders are struggling to predict what the Shark Clan
+          will evolve into next.
+     </p>
+     <p>
+      With countless planets at risk and CC forces stretched across the galaxy,
+          the situation has officially reached a critical level. High Command has
+          declared a galaxy-wide emergency.
+     </p>
+     <p>
+      All available military personnel, resources, and allied civilizations
+          are being called upon to assist in the war effort. This is no longer
+          just a war between the Cat Conquerors and the Shark Clan. It is a fight
+          for the survival of the entire galaxy.
+     </p>
+     <p>
+      <strong>
+       ALL HANDS ON DECK.
+      </strong>
+     </p>
+    </article>
+    <section class="sources">
+     <h2>
+      Sources
+     </h2>
+     <p>
+      CC Galactic News, CC Research and Discovery, and Cat Conquerors
+          High Command.
+     </p>
+    </section>
+   </section>
+  </main>
+  <footer class="site-footer">
+   Cat Conquerors Galactic Defense Network -
+    Stand against the Shark Clan
+  </footer>
+  <div style="background:#f7f3e9;padding:12px;text-align:center;font:16px Arial">
+   <a href="../index.html" style="color:#234735">
+    ← Back to Client Design Pages
+   </a>
+  </div>
+ </body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostles Spotlights</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #E5ECED;
+        }
+
+        .panel {
+            position: relative;
+            width: min(980px, calc(100vw - 20px));
+            aspect-ratio: 1.29;
+            box-sizing: border-box;
+            margin: 0 auto;
+            border: 10px solid black;
+            border-radius: 35px;
+            background-image: url("images/christus.webp");
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+        }
+
+        h1, h2 {
+            position: absolute;
+            left: 0;
+            width: 100%;
+            color: white;
+            text-align: center;
+            font-weight: normal;
+            margin: 0;
+        }
+
+        h1 {
+            top: 2.5%;
+            font-size: clamp(24px, 4.2vw, 42px);
+        }
+
+        h2 {
+            top: 33.5%;
+            font-size: clamp(16px, 2.8vw, 28px);
+        }
+
+        .presidency,
+        .apostles {
+            position: absolute;
+            left: 50%;
+            display: grid;
+            transform: translateX(-50%);
+        }
+
+        .presidency {
+            top: 9.5%;
+            grid-template-columns: repeat(3, 1fr);
+            gap: clamp(10px, 3.8vw, 38px);
+        }
+
+        .apostles {
+            top: 39%;
+            grid-template-columns: repeat(4, 1fr);
+            gap: clamp(18px, 3.8vw, 38px) clamp(12px, 2.8vw, 28px);
+        }
+
+        .apostle {
+            display: block;
+            width: clamp(60px, 10.2vw, 100px);
+            aspect-ratio: 1;
+            box-sizing: content-box;
+            border: 6px solid white;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .presidency .apostle {
+            width: clamp(90px, 14.3vw, 140px);
+        }
+
+        @media (max-width: 600px) {
+            .panel {
+                height: 450px;
+                aspect-ratio: auto;
+                border-width: 7px;
+                border-radius: 24px;
+            }
+
+            .apostle {
+                border-width: 3px;
+            }
+
+            .apostles .apostle {
+                width: clamp(40px, 10.2vw, 60px);
+            }
+
+            .presidency .apostle {
+                width: clamp(64px, 14.3vw, 86px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="panel">
+    <h1>First Presidency</h1>
+
+    <div class="presidency">
+        <img src="images/eyring.webp" class="apostle" alt="Henry B. Eyring">
+        <img src="images/oaks.webp" class="apostle" alt="Dallin H. Oaks">
+        <img src="images/christofferson.webp" class="apostle" alt="D. Todd Christofferson">
+    </div>
+
+    <h2>Quorum of the Twelve Apostles</h2>
+
+    <div class="apostles">
+        <img src="images/holland.webp" class="apostle" alt="Jeffrey R. Holland">
+        <img src="images/uchtdorf.webp" class="apostle" alt="Dieter F. Uchtdorf">
+        <img src="images/bednar.webp" class="apostle" alt="David A. Bednar">
+        <img src="images/cook.webp" class="apostle" alt="Quentin L. Cook">
+
+        <img src="images/anderson.webp" class="apostle" alt="Neil L. Andersen">
+        <img src="images/rasband.webp" class="apostle" alt="Ronald A. Rasband">
+        <img src="images/stevenson.webp" class="apostle" alt="Gary E. Stevenson">
+        <img src="images/renlund.webp" class="apostle" alt="Dale G. Renlund">
+
+        <img src="images/gong.webp" class="apostle" alt="Gerrit W. Gong">
+        <img src="images/soares.webp" class="apostle" alt="Ulisses Soares">
+        <img src="images/kearon.webp" class="apostle" alt="Patrick Kearon">
+        <img src="images/causse.webp" class="apostle" alt="Gérald Caussé">
+    </div>
+</div>
+
+</body>
+</html>

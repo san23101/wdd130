@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Crow Cawmentary
+  </title>
+  <style>
+   .logo{
+            position: absolute;
+            left: 40px;
+            top: 60px;
+            height: 170px;
+            width: auto;
+            border-radius: 50%;
+            object-fit: cover   ;
+        }
+            
+        body{
+            background: black;
+            color: white;   
+            font-size: 32pt
+        }
+
+        header{
+            background-color: #313131;
+            color: #ffc540;
+            text-align: center;
+            font-size: 30px;
+        }
+        nav{
+            display: flex;
+            width: 100%;
+            margin-top: 20px;
+            background-color: #939393;
+            color: white;
+            border-radius: 10px;
+        }
+
+        nav a{
+            flex:1;
+            font-size: 40px;
+            color:white;
+            text-decoration: none;
+        }
+
+        nav a:hover{
+            background-color: #313131;
+            transition: 0.25s;
+        }
+
+        nav a:link{
+            color: white;
+        }
+    
+        main{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            padding: 25px;
+        }
+        #heroImg{
+            width: 100%;
+            max-height: 500px;
+            object-fit: cover;
+        }
+
+        main img{
+            border-radius: 50px;
+            border: #939393 5px solid;
+        }
+
+        .heading {
+            padding: 25px;
+            color: white;
+        }
+
+        .heading h1 {
+            color: #e9bc57;
+        }
+
+        .heading p {
+            line-height: 1.6;
+        }
+
+        .heading_img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 25px;
+            border: 5px #939393 solid
+        }
+        
+        #block1, #block2{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            border: 5px #939393 solid;
+            background-color: #303030;
+            padding: 20px;
+        }
+
+        #block2{
+            flex-direction: row-reverse;
+        }
+
+        .info{
+            width: 60%;
+        }
+
+        .info h2{
+            color: #e9bc57;
+            text-align: center;
+        }
+
+        .info p{
+            font-size: 25pt;
+            
+        }
+
+        #block1 img, #block2 img{
+            height: 100%;
+            width: 40%;
+            height: auto;
+            object-fit: cover;
+            border-radius: 25px;
+            border: 5px #939393 solid
+        }
+
+        footer{ 
+            color: black;
+            background-color: #939393;
+            text-align: center;
+            border-radius: 25px;
+            font-size: 30px; 
+        }
+
+        #credits{
+            display: flex;
+            justify-content: space-around;
+        }
+  </style>
+ </head>
+ <body>
+  <header>
+   <img alt="logo" class="logo" src="images/crowcawmentary_logo.jpg"/>
+   <h1>
+    Crow Cawmentary
+   </h1>
+   <h2>
+    Biology
+   </h2>
+   <nav>
+    <a href="index.html">
+     Home
+    </a>
+    <a href="superstitions.html">
+     Superstitions
+    </a>
+    <a href="page2.html">
+     Biology
+    </a>
+   </nav>
+  </header>
+  <main>
+   <img alt="crow biology" id="heroImg" src="images/bioHero.png"/>
+   <div id="block1">
+    <div class="info">
+     <h2>
+      Anatomy and Physical Characteristics
+     </h2>
+     <p>
+      Crows are medium-sized birds belonging to the 
+                    Corvidae family, which also includes ravens, magpies, 
+                    and jays. The American crow (Corvus brachyrhynchos) 
+                    is recognized by its entirely black feathers, sturdy 
+                    beak, strong legs, and fan-shaped tail. Their feathers 
+                    often have a subtle blue or purple sheen when viewed 
+                    in sunlight, despite appearing completely black from a 
+                    distance. Crows are highly adaptable birds, capable of 
+                    living in forests, grasslands, farmland, and even densely 
+                    populated cities. Their varied diet consists of insects, 
+                    seeds, fruits, small animals, and carrion, making them 
+                    opportunistic omnivores. Their physical adaptability 
+                    and ability to thrive in a wide range of environments 
+                    have helped make them one of the most recognizable birds 
+                    across North America.
+     </p>
+    </div>
+    <img alt="branch crows" src="images/bio1.png"/>
+   </div>
+   <div id="block2">
+    <div class="info">
+     <h2>
+      Intelligence and Social Behavior
+     </h2>
+     <p>
+      Crows are widely regarded as some of the most intelligent 
+                    birds in the animal kingdom, displaying problem-solving 
+                    abilities and social behaviors that are surprisingly 
+                    complex. They can recognize individual human faces, 
+                    remember people who have threatened them, and even 
+                    communicate these experiences to other crows. Some crows 
+                    have been observed using tools, solving multi-step 
+                    puzzles, and adapting their behavior to obtain food. 
+                    They are also highly social animals, often living in 
+                    family groups and working together to defend their 
+                    territory, raise their young, and warn one another of 
+                    potential dangers. Young crows may even remain with their 
+                    parents for several years, helping care for younger 
+                    siblings before eventually establishing territories of 
+                    their own. Their intelligence, memory, and close social 
+                    relationships make crows especially fascinating subjects 
+                    of study.
+     </p>
+    </div>
+    <img alt="pole crows" src="images/bio2.png"/>
+   </div>
+  </main>
+  <footer>
+   © Crow Cawmentary 2026
+   <br/>
+   <a href="https://webmailbyui.sharepoint.com/:w:/r/sites/WebFundamentals-Project00/_layouts/15/Doc.aspx?action=edit&amp;sourcedoc=%7Bfb8db30b-88ad-4056-b0b7-7400a5cae70b%7D&amp;wdExp=TEAMS-TREATMENT&amp;web=1&amp;isSPOFile=1&amp;ovuser=e6ac1d1f-d695-4ef1-91d4-94cddef8be11%2Csamueltys268yt%40byui.edu&amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtV2ViIiwiQXBwVmVyc2lvbiI6IjE0MTUvMjYxMTAxMDA3MTYifQ%3D%3D">
+    Site Plan
+   </a>
+   <div id="credits">
+    <p>
+     Hannah Peer (Client)
+    </p>
+    <p>
+     Tyson Jerauld (Lead Dev)
+    </p>
+    <p>
+     Louis Sanchez (Junior Dev 1)
+    </p>
+    <p>
+     John Craig (Junior Dev 2)
+    </p>
+   </div>
+  </footer>
+  <div style="background:#f7f3e9;padding:12px;text-align:center;font:16px Arial">
+   <a href="../index.html" style="color:#234735">
+    ← Back to Client Design Pages
+   </a>
+  </div>
+ </body>
+</html>

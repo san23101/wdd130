@@ -1,0 +1,64 @@
+/* Crow Cawmentary — matched to Biology page */
+:root {
+    --black: #000000;
+    --graphite: #313131;
+    --white: #ffffff;
+    --gray: #939393;
+    --yellow: #ffc540;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 12px 4px 0;
+    background: var(--black);
+    color: var(--white);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 16px;
+}
+.brand {
+    position: relative;
+    background: var(--graphite);
+    color: var(--yellow);
+    text-align: center;
+    min-height: 94px;
+    padding: 0 100px 10px;
+}
+.brand a { position: absolute; left: 14px; top: 9px; }
+.brand img { display: block; width: 80px; height: 80px; border-radius: 50%; }
+.site-title { font-size: 28px; font-weight: bold; margin: 0 0 18px; }
+h1 { font-size: 22px; margin: 0; }
+nav { display: flex; background: var(--gray); border-radius: 3px; }
+nav a { flex: 1; text-align: center; color: var(--white); text-decoration: none; font-size: 20px; }
+nav a:hover, nav a:focus-visible { color: var(--black); background: var(--yellow); }
+main { padding: 10px; }
+.hero img { display: block; width: 100%; height: clamp(150px, 8.5vw, 240px); object-fit: cover; object-position: center 40%; border: 2px solid var(--gray); border-radius: 24px; }
+.intro { background: var(--yellow); color: var(--black); padding: 12px; margin: 24px 0; border: 2px solid var(--gray); }
+.intro p { margin: 0; }
+.content-block { display: grid; grid-template-columns: 3fr 2fr; align-items: center; gap: 10px; background: var(--graphite); border: 2px solid var(--gray); padding: 10px; margin: 24px 0; min-height: 420px; }
+.copy { min-width: 0; }
+h2 { color: var(--yellow); text-align: center; font-size: 28px; margin: 0 0 26px; }
+h3 { color: var(--yellow); font-size: 20px; margin: 0 0 8px; }
+p { margin: 0 0 1em; }
+.copy p:last-child { margin-bottom: 0; }
+.content-block img { display: block; width: 100%; height: auto; border: 2px solid var(--gray); border-radius: 12px; }
+.content-block:not(.myths) img { height: clamp(360px, 25vw, 750px); object-fit: cover; object-position: center 65%; }
+.myths { grid-template-columns: 2fr 3fr; }
+.myths img { grid-column: 1; grid-row: 1; }
+.myths .copy { grid-column: 2; grid-row: 1; }
+ol { padding-left: 24px; }
+li { margin-bottom: 18px; }
+footer { background: var(--gray); color: var(--black); text-align: center; padding: 16px; }
+footer a { color: var(--black); }
+footer p { margin: 8px 0; }
+@media (max-width: 700px) {
+    .brand { padding: 8px 64px; min-height: 75px; }
+    .brand a { left: 8px; }
+    .brand img { width: 50px; height: 50px; }
+    .site-title { font-size: 22px; margin-bottom: 8px; }
+    h1, nav a { font-size: 16px; }
+    .hero img { height: 180px; }
+    .content-block, .myths { grid-template-columns: 1fr; min-height: 0; }
+    .myths img, .myths .copy { grid-column: auto; grid-row: auto; }
+    .content-block:not(.myths) img { height: auto; max-height: 500px; object-fit: contain; }
+    h2 { font-size: 24px; }
+}

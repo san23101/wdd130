@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
+   WDD 130 Portfolio | Louis Sanchez
+  </title>
+<link href="styles/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header" id="top">
+<a class="brand" href="index.html">
+<img alt="" src="portal-logo.svg"/>
+<span>
+     Louis Sanchez
+     <small>
+      Web Development Portfolio
+     </small>
+</span>
+</a>
+<nav aria-label="Main navigation">
+<a aria-current="page" href="index.html">
+     Home
+    </a>
+<a href="wwr/index.html">
+     WWR
+    </a>
+<a href="ice.html">
+     ICE
+    </a>
+<a href="clients/index.html">
+     Clients
+    </a>
+<a href="about.html">
+     About Me
+    </a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div>
+<p class="eyebrow">
+      BYU–Idaho · WDD 130
+     </p>
+<h1>
+      Building my future,
+      <br/>
+      one website at a time.
+     </h1>
+<p>
+      Hi, I’m Louis Sanchez, a Data Science student exploring web development. This portfolio brings together my projects, exercises, and progress throughout Web Fundamentals.
+     </p>
+<a class="button" href="#work">
+      Explore my work
+     </a>
+</div>
+<div class="hero-art">
+<img alt="Portrait of Louis Sanchez" src="images/louis-sanchez.webp"/>
+<span>
+      LEARN · DESIGN · BUILD
+     </span>
+</div>
+</section>
+<section id="work">
+<p class="eyebrow">
+     My portfolio
+    </p>
+<h2>
+     Featured work
+    </h2>
+<div class="cards">
+<article>
+<img alt="Whitewater rafting" src="wwr/images/rapids.jpg"/>
+<div class="card-body">
+<p class="eyebrow">
+        01 / Website
+       </p>
+<h3>
+        White Water Rafting
+       </h3>
+<p>
+        Explore Sanchez Water, my rafting website featuring guided trips and river adventures.
+       </p>
+<a href="wwr/index.html">
+        Visit WWR →
+       </a>
+</div>
+</article>
+<article>
+<img src="images/campus.webp" alt="University campus building">
+<div class="card-body">
+<p class="eyebrow">
+        02 / Exercises
+       </p>
+<h3>
+        In-Class Exercises
+       </h3>
+<p>
+        Explore my practice with HTML, CSS Grid, images, forms, and page layouts.
+       </p>
+<a href="ice.html">
+        Browse ICE →
+       </a>
+</div>
+</article>
+<article>
+<img src="images/clients.webp" alt="University students working together on projects"> 
+<div class="card-body">
+<p class="eyebrow">
+        03 / Team projects
+       </p>
+<h3>
+        Client Design Pages
+       </h3>
+<p>
+        Explore the websites I helped build as a lead and junior developer.
+       </p>
+<a href="clients/index.html">
+        View client projects →
+       </a>
+</div>
+</article>
+</div>
+</section>
+<section aria-labelledby="bagel-title" class="bagel-feature">
+<div>
+<p class="eyebrow">
+      Personal website · Client role
+     </p>
+<h2 id="bagel-title">
+      Bagel Bliz
+     </h2>
+<p>
+      My personal food website shares my passion for bagels, sandwich recipes, and creative food ideas. I collaborated with classmates who developed the website from my design plan.
+     </p>
+</div>
+<a class="button" href="https://nessietheduckessofspace.github.io/wdd130-Sanchez/">
+     Visit Bagel Bliz
+    </a>
+</section>
+<section class="about" id="about">
+<div class="about-mark">
+<img src="images/louis-about.webp" alt="Louis Sanchez smiling outdoors">
+</div>
+<div>
+<p class="eyebrow">
+      About me
+     </p>
+<h2>
+      A student learning by building
+     </h2>
+<p>
+      I’m Louis Sanchez, a Data Science student at BYU–Idaho with a passion for technology, problem-solving, and creating practical solutions. Through my work in data analysis, I have developed an interest in using information to help businesses make better decisions. WDD 130 has given me the opportunity to expand my skills in HTML, CSS, responsive design, and team collaboration. My goal is to combine data science and web development to build useful, accessible tools that make a meaningful difference.
+     </p>
+<ul class="skills"><li>HTML</li><li>CSS</li><li>CSS Grid</li><li>Data Science</li></ul>
+<div class="profile-links">
+<a href="https://github.com/san23101">
+       GitHub
+      </a>
+<a href="https://www.linkedin.com/in/louis-sanchez-5a52952aa">
+       LinkedIn
+      </a>
+<a href="about.html">Read more about me</a></div>
+</div>
+</section><section class="learning"><h2>Learning portfolio</h2><h3>Web development foundations</h3><h4>Skills practiced</h4><h5>Layout and structure</h5><h6>Project examples</h6><div class="table-wrap"><table><caption>Coursework and skills</caption><thead><tr><th scope="col">Project</th><th scope="col">Skills practiced</th></tr></thead><tbody><tr><th scope="row">White Water Rafting</th><td>Semantic HTML and responsive layout</td></tr><tr><th scope="row">ICE</th><td>CSS Grid, forms and images</td></tr><tr><th scope="row">Client Design Pages</th><td>Team collaboration and consistent styling</td></tr></tbody></table></div></section>
+<section class="contact" id="contact">
+<div>
+<p class="eyebrow">
+      Get in touch
+     </p>
+<h2>
+      Contact me
+     </h2>
+<p>
+      This is a sample contact form for my course portfolio. It does not send or store messages.
+     </p>
+</div>
+<form id="contact-form">
+<div class="fields">
+<label>
+       Name
+       <input autocomplete="name" name="name" required=""/>
+</label>
+<label>
+       Email
+       <input autocomplete="email" name="email" required="" type="email"/>
+</label>
+</div>
+<label>
+      Message
+      <textarea name="message" required="" rows="4"></textarea>
+</label>
+<button class="button" type="submit">
+      Submit
+     </button>
+<p id="form-status" role="status">
+</p>
+</form>
+<script>
+     document.getElementById('contact-form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-status').textContent='Demo complete. No message was sent.';});
+    </script>
+</section>
+</main>
+<footer>
+<span>
+    © 2026 Louis Sanchez · WDD 130
+   </span>
+<a href="#top">
+    Back to top ↑
+   </a>
+</footer>
+</body>
+</html>

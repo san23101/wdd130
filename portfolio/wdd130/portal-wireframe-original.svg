@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1700" role="img" aria-labelledby="title description">
+    <title id="title">Louis Sanchez portfolio portal wireframe</title>
+    <desc id="description">A labeled full-page desktop wireframe with header, four navigation links, introduction, featured project cards, About Me section, contact form, and footer.</desc>
+    <defs>
+        <style>
+            .page { fill: #f7f3e9; stroke: #234735; stroke-width: 3; }
+            .box { fill: #fff; stroke: #234735; stroke-width: 3; }
+            .soft { fill: #e6e8e4; stroke: #234735; stroke-width: 2; }
+            .accent { fill: #d7c2a3; stroke: #234735; stroke-width: 2; }
+            .line { stroke: #76543b; stroke-width: 3; stroke-linecap: round; }
+            .label { font: 700 25px Arial, Helvetica, sans-serif; fill: #234735; }
+            .small { font: 20px Arial, Helvetica, sans-serif; fill: #76543b; }
+            .title { font: 700 34px Georgia, 'Times New Roman', serif; fill: #234735; }
+            .section { font: 700 28px Georgia, 'Times New Roman', serif; fill: #234735; }
+        </style>
+    </defs>
+    <rect width="1200" height="1700" fill="#e6e8e4"/>
+    <text x="60" y="58" class="title">PORTAL PAGE · DESKTOP WIREFRAME</text>
+    <text x="60" y="91" class="small">Louis Sanchez · WDD 130</text>
+
+    <rect x="60" y="120" width="1080" height="1510" rx="12" class="page"/>
+
+    <rect x="95" y="155" width="1010" height="100" rx="8" class="box"/>
+    <rect x="120" y="173" width="64" height="64" rx="12" class="accent"/>
+    <text x="136" y="215" class="label">LS</text>
+    <text x="205" y="198" class="label">LOUIS SANCHEZ</text>
+    <text x="205" y="229" class="small">Web Development Portfolio</text>
+    <text x="650" y="213" class="small">HOME</text>
+    <text x="740" y="213" class="small">WWR</text>
+    <text x="820" y="213" class="small">ICE</text>
+    <text x="885" y="213" class="small">ABOUT ME</text>
+    <text x="95" y="290" class="label">1 · HEADER + NAVIGATION</text>
+
+    <rect x="95" y="325" width="1010" height="320" rx="8" class="box"/>
+    <text x="130" y="374" class="label">2 · INTRODUCTION / HERO</text>
+    <text x="130" y="437" class="title">Welcome to my portfolio</text>
+    <line x1="130" y1="472" x2="650" y2="472" class="line"/>
+    <line x1="130" y1="504" x2="610" y2="504" class="line"/>
+    <line x1="130" y1="536" x2="590" y2="536" class="line"/>
+    <rect x="130" y="565" width="210" height="50" rx="8" class="accent"/>
+    <text x="155" y="598" class="small">EXPLORE MY WORK</text>
+    <rect x="760" y="390" width="285" height="220" rx="8" class="soft"/>
+    <text x="824" y="490" class="label">PORTRAIT /</text>
+    <text x="844" y="523" class="label">PERSONAL IMAGE</text>
+
+    <rect x="95" y="690" width="1010" height="365" rx="8" class="box"/>
+    <text x="130" y="738" class="label">3 · FEATURED WORK</text>
+    <text x="130" y="780" class="small">Short introduction to class projects and ICE exercises</text>
+    <rect x="130" y="812" width="290" height="205" rx="8" class="soft"/>
+    <rect x="145" y="828" width="260" height="92" rx="5" class="box"/>
+    <text x="220" y="881" class="small">PROJECT IMAGE</text>
+    <text x="155" y="955" class="section">WWR Project</text>
+    <text x="155" y="987" class="small">Description + project link</text>
+    <rect x="455" y="812" width="290" height="205" rx="8" class="soft"/>
+    <rect x="470" y="828" width="260" height="92" rx="5" class="box"/>
+    <text x="545" y="881" class="small">PROJECT IMAGE</text>
+    <text x="480" y="955" class="section">ICE Exercises</text>
+    <text x="480" y="987" class="small">Description + project link</text>
+    <rect x="780" y="812" width="290" height="205" rx="8" class="soft"/>
+    <rect x="795" y="828" width="260" height="92" rx="5" class="box"/>
+    <text x="870" y="881" class="small">PROJECT IMAGE</text>
+    <text x="805" y="955" class="section">More Work</text>
+    <text x="805" y="987" class="small">Description + project link</text>
+
+    <rect x="95" y="1100" width="1010" height="245" rx="8" class="box"/>
+    <text x="130" y="1148" class="label">4 · ABOUT ME</text>
+    <rect x="130" y="1172" width="220" height="135" rx="8" class="soft"/>
+    <text x="167" y="1245" class="small">PERSONAL IMAGE</text>
+    <text x="385" y="1204" class="section">A little about me</text>
+    <line x1="385" y1="1240" x2="1015" y2="1240" class="line"/>
+    <line x1="385" y1="1272" x2="980" y2="1272" class="line"/>
+    <line x1="385" y1="1304" x2="930" y2="1304" class="line"/>
+
+    <rect x="95" y="1390" width="1010" height="155" rx="8" class="box"/>
+    <text x="130" y="1435" class="label">5 · CONTACT FORM</text>
+    <rect x="130" y="1460" width="235" height="48" rx="5" class="soft"/>
+    <text x="148" y="1491" class="small">NAME</text>
+    <rect x="385" y="1460" width="300" height="48" rx="5" class="soft"/>
+    <text x="403" y="1491" class="small">EMAIL</text>
+    <rect x="705" y="1460" width="260" height="48" rx="5" class="soft"/>
+    <text x="723" y="1491" class="small">MESSAGE</text>
+    <rect x="985" y="1460" width="85" height="48" rx="5" class="accent"/>
+    <text x="997" y="1491" class="small">SEND</text>
+
+    <rect x="95" y="1570" width="1010" height="42" rx="6" class="soft"/>
+    <text x="390" y="1599" class="small">6 · FOOTER: Louis Sanchez · WDD 130 · optional social links</text>
+</svg>
