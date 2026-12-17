@@ -1,0 +1,8 @@
+/* Client report only — keep existing style.css unchanged. */
+.report-grid { align-items: stretch; grid-template-columns: repeat(3,minmax(0,1fr)); }
+.report-column { min-width: 0; display: grid; grid-template-rows: subgrid; grid-row: span 2; gap: 20px; }
+.report-box { margin: 0; padding: 22px; background: var(--white,#fff); border: 1px solid var(--gray,#e6e8e4); border-top: 4px solid var(--forest,#234735); border-radius: 10px; overflow-wrap: anywhere; }
+.report-box h2 { font-size: 1.35rem; }
+.reflection-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+.draft-note { margin-top: 1rem; padding: 12px; background: var(--cream,#f7f3e9); border-left: 3px solid var(--wood,#76543b); font-size: .9rem; color: var(--wood,#76543b); }
+@media(max-width: 800px) { .report-grid,.reflection-grid { grid-template-columns: 1fr; } .report-column { grid-template-rows: auto auto; grid-row: auto; } }
